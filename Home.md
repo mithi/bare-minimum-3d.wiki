@@ -20,12 +20,12 @@ const { container, data } = renderScene(
 
 ```
 
-These are the shape of [viewSettings, sceneSettings and sceneOptions](https://github.com/mithi/bare-minimum-3d/blob/master/src/parameter-types.ts). Here is a [concrete example](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-settings.ts). This is the [example of the data](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-data-3d.ts) you pass in (`data3d`).
+These are the shape of [viewSettings, sceneSettings, and sceneOptions](https://github.com/mithi/bare-minimum-3d/blob/master/src/parameter-types.ts). Here is a [concrete example](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-settings.ts). This is the [example of the data](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-data-3d.ts) you pass in (`data3d`).
 And finally, [this](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/output-data-2d.ts) is what the function `renderScene` spits out, which you are expected to feed to the [`BareMinimum2d`](https://github.com/mithi/bare-minimum-2d) component.
 
-- `SceneOptions`
-- `SceneSettings`
-- `ViewSettings`
+- [`SceneOptions`](https://github.com/mithi/bare-minimum-3d/wiki/SceneOptions)
+- [`SceneSettings`](https://github.com/mithi/bare-minimum-3d/wiki/SceneSettings)
+- [`ViewSettings`](https://github.com/mithi/bare-minimum-3d/wiki/ViewSettings)
 
 
 
