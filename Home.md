@@ -16,6 +16,11 @@ const { container, data } = renderScene(
         data3d
     )
 
+## Limitations
+
+This library does not perform [clipping](https://www.gabrielgambetta.com/computer-graphics-from-scratch/clipping.html) or [hidden surface removal](https://www.gabrielgambetta.com/computer-graphics-from-scratch/hidden-surface-removal.html). It would be best to implement the **painter’s algorithm**, **back face culling**, and **depth buffering** , but this is not a priority in the foreseeable future.
+
+
 <BareMinimum2d {...{container, data} />
 
 ```
