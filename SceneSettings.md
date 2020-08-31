@@ -1,7 +1,7 @@
 The coordinate frame where the origin is **yellow** is the **world coordinate frame**. The coordinate from where the origin is **green** is the **cube scene coordinate frame**, the green point is the center of the cube. The `edgeAxes` coordinate frame is the one with a **magenta** origin point. The yellow axis is the z axis for all three coordinate frames, while the red axis is the x axis, and the blue axis is the y axis. You cannot see the y axis of the world coordinate frame because it is pointing towards you. 
 
 
-In the left, the `cubeZoffset=0.5`, in the right `cubeZoffset=-5`. The `cubeZoffset` is the offset of the center of the cube wrt to the world coordinate frame in the Z axis. The pyramid data in both occasions is offset by `dataZoffset=1` 
+In the left, the `cubeZoffset=0.5`, in the right `cubeZoffset=-0.5`. The `cubeZoffset` is the offset of the center of the cube wrt to the world coordinate frame in the Z axis. The pyramid data in both occasions is offset by `dataZoffset=1`. `cubeZoffset` and `dataZoffset` should be ideally between `-1` and `1`
 
 | left | right|
 |---|---|
