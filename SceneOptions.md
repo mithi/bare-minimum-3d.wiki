@@ -1,4 +1,39 @@
 # `SceneOptions`
+```
+interface SceneSettings {
+    cubeRange: number
+    cubeZoffset: number
+    dataZoffset: number
+    paperXrange: number
+    paperYrange: number
+}
+
+interface SceneOptions {
+    paper: ModelOptions
+    xyPlane?: ModelOptions
+    sceneEdges?: ModelOptions
+    crossLines?: ModelOptions
+    edgeAxes?: AxesOptions
+    worldAxes?: AxesOptions
+    cubeAxes?: AxesOptions
+}
+
+interface ModelOptions {
+    color: string
+    opacity?: number
+}
+
+interface AxesOptions {
+    intersectionPointColor: string
+    intersectionPointSize?: number
+    xColor: string
+    yColor: string
+    zColor: string
+    lineSize?: number
+    edgeOpacity?: number
+}
+```
+
 Here are some optional elements you can display in addition to your data
 - `worldAxes`,
 - `edgeAxes`
