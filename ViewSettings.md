@@ -1,3 +1,18 @@
+```
+interface ViewSettings {
+    camTx: number
+    camTy: number
+    camTz: number
+    camZoom: number
+    canvasToViewRatio: number
+    cubeRx: number
+    cubeRy: number
+    cubeRz: number
+    defaultCamOrientation: string
+    defaultCamZoffset: number
+}
+
+```
 The `defaultCamOrientation` specifies the orientation of the cube when `cubeRx=0`, `cubeRy=0` and `cubeRz=0` (which are rotations of the cube) are all zero. 
 
 As discussed in the other pages, The world coordinate frame has the yellow point as the origin, the yellow axis is the z axis, the red axis is the y axis and the blue axis is the y axis, and `dataZoffset=1` (the pyramid).
