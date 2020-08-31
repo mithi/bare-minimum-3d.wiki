@@ -25,7 +25,7 @@ This library does not perform [clipping](https://www.gabrielgambetta.com/compute
 
 ```
 
-These are the shapes of [viewSettings, sceneSettings, and sceneOptions](https://github.com/mithi/bare-minimum-3d/blob/master/src/parameter-types.ts). Here is a [concrete example](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-settings.ts). This is the [example of the data](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-data-3d.ts) you pass in (`data3d`).
+These are the shapes of [viewSettings, sceneSettings, and sceneOptions](https://github.com/mithi/bare-minimum-3d/blob/master/src/parameter-types.ts). Here is a [concrete example](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-settings.ts). This is an [example of the data](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-data-3d.ts) you pass in (`data3d`).
 And finally, [this](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/output-data-2d.ts) is what the function `renderScene` spits out, which you are expected to feed to the [`BareMinimum2d`](https://github.com/mithi/bare-minimum-2d) component.
 
 - [`SceneOptions`](https://github.com/mithi/bare-minimum-3d/wiki/SceneOptions)
