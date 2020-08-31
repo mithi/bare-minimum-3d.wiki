@@ -1,7 +1,7 @@
 A small package to transform declared 3d data (points, polygons, lines)
 to 2d data. The output is intended to be fed to a [`bare-minimum-2d`](https://github.com/mithi/bare-minimum-2d) plot.
 
-But you can checkout a demo application in: https://mithi.github.io/hello-3d-world/
+But you can checkout a demo application in: https://mithi.github.io/hello-3d-world/ and play with the parameters.
 
 This is how you use it:
 
