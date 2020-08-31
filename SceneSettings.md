@@ -1,3 +1,23 @@
+```js
+interface SceneSettings {
+    cubeRange: number
+    cubeZoffset: number
+    dataZoffset: number
+    paperXrange: number
+    paperYrange: number
+}
+```
+`PaperXrange` and `PaperYrange` are the range of `BareMinimum2d` plot, where we project the 3d plot. (see [documentation](https://github.com/mithi/bare-minimum-2d/blob/master/README.md) of BareMinimum2d for details.
+```js
+                  yRange/2
+                     |
+                     |
+  -xRange/2 -------(0,0)--------- xRange/2
+                     |
+                     |
+                   -yRange/2
+```
+
 The coordinate frame where the origin is **yellow** is the **world coordinate frame**. The coordinate from where the origin is **green** is the **cube scene coordinate frame**, the green point is the center of the cube. The `edgeAxes` coordinate frame is the one with a **magenta** origin point. The yellow axis is the z axis for all three coordinate frames, while the red axis is the x axis, and the blue axis is the y axis. You cannot see the y axis of the world coordinate frame because it is pointing towards you. 
 
 
