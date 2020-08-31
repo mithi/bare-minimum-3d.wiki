@@ -1,8 +1,34 @@
 A small package to transform declared 3d data (points, polygons, lines)
 to 2d data. The output is intended to be fed to a [`bare-minimum-2d`](https://github.com/mithi/bare-minimum-2d) plot.
 
-The [documentation](https://github.com/mithi/bare-minimum-3d/wiki/) on how to use this library is still under heavy construction.
-
 But you can checkout a demo application in: https://mithi.github.io/hello-3d-world/
 
-![](https://user-images.githubusercontent.com/1670421/91668232-c04c9c00-eb3d-11ea-8673-c1a525c7bc27.png)
+This is how you use it:
+
+```js 
+import BareMinimum2d from "@mithi/bare-minimum-2d"
+import renderScene from "@mithi/bare-minimum-3d"
+
+const { container, data } = renderScene(
+        viewSettings,
+        sceneSettings,
+        sceneOptions,
+        data3d
+    )
+
+<BareMinimum2d {...{container, data} />
+
+```
+
+These are the shape of [viewSettings, sceneSettings and sceneOptions](https://github.com/mithi/bare-minimum-3d/blob/master/src/parameter-types.ts). Here is a [concrete example](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-settings.ts). This is the [example of the data](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/input-data-3d.ts) you pass in (`data3d`).
+And finally, [this](https://github.com/mithi/bare-minimum-3d/blob/master/test/data/output-data-2d.ts) is what the function `renderScene` spits out, which you are expected to feed to the [`BareMinimum2d`](https://github.com/mithi/bare-minimum-2d) component.
+
+- `SceneOptions`
+- `SceneSettings`
+- `ViewSettings`
+
+
+
+
+
+
