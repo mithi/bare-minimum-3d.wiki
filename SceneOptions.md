@@ -1,13 +1,5 @@
 # `SceneOptions`
 ```
-interface SceneSettings {
-    cubeRange: number
-    cubeZoffset: number
-    dataZoffset: number
-    paperXrange: number
-    paperYrange: number
-}
-
 interface SceneOptions {
     paper: ModelOptions
     xyPlane?: ModelOptions
