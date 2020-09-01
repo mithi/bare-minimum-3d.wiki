@@ -42,3 +42,4 @@ Here are some optional elements you can display in addition to your data
 <img width="1258" alt="Screen Shot 2020-08-31 at 2 47 21 PM" src="https://user-images.githubusercontent.com/1670421/91690805-27e40500-eb99-11ea-8df4-15de2b56c925.png">
 
 
+Each element is optional (except for `paper`), if you don't specify the required arguments for any of the elements, this particular element will not be shown.
