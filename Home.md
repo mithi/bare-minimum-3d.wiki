@@ -2,6 +2,7 @@ A small package to transform declared 3d data (points, polygons, lines)
 to 2d data. The output is intended to be fed to a [`bare-minimum-2d`](https://github.com/mithi/bare-minimum-2d) plot.
 
 But you can checkout a demo application in: https://mithi.github.io/hello-3d-world/ and play with the parameters.
+See also: [Why I created this project](https://github.com/mithi/bare-minimum-3d/wiki/Why-I-created-this-project)
 
 This is how you use it:
 
@@ -30,7 +31,6 @@ And finally, [this](https://github.com/mithi/bare-minimum-3d/blob/master/test/da
 ## Limitations
 
 This library does not perform [clipping](https://www.gabrielgambetta.com/computer-graphics-from-scratch/clipping.html) or [hidden surface removal](https://www.gabrielgambetta.com/computer-graphics-from-scratch/hidden-surface-removal.html). It would be best to implement the **painter’s algorithm**, **back face culling**, and **depth buffering** , but this is not a priority in the foreseeable future.
-
 
 
 
