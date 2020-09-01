@@ -9,4 +9,4 @@ The current options that I found were: [`Plotly`](https://plotly.com/python/3d-c
 
 # I needed something with an easy declarative API that is extremely lightweight and ***just works***. 
 
-That's why I created `bare-minimum-2d` and `bare-minimum3d`. `bare-minimum-3d` has zero dependencies. `bare-minimum-2d` also has zero dependencies (but `React` is naturally its peer dependency as it is a React component). `bare-minimum-3d` has an install size of only about `50kb` while `bare-minimum-2d` is about `28kB`. With a combined install size of about `80kB`, it's between fifteen to twenty times smaller than the best available option! 
+That's why I created `bare-minimum-2d` and `bare-minimum3d`. `bare-minimum-3d` has zero dependencies. `bare-minimum-2d` also has zero dependencies (Note: `React` is naturally its peer dependency as it is a React component). `bare-minimum-3d` has an install size of only about `50kb` while `bare-minimum-2d` is about `28kB`. With a combined install size of about `80kB`, it's between fifteen to twenty times smaller than the best available option! 
