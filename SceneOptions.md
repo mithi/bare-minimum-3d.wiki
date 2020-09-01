@@ -1,5 +1,5 @@
 # `SceneOptions`
-```
+```ts
 interface SceneOptions {
     paper: ModelOptions
     xyPlane?: ModelOptions
