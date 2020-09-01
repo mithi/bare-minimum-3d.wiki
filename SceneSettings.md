@@ -33,7 +33,6 @@ In the picture below, `dataZoffset=-1` while `cubeZoffset=-0.5`. The offset of i
 By default, edge of the cube has a length of `2`, which is a range of from `-1` to `+1` (see [UnitCube of this file](https://github.com/mithi/bare-minimum-3d/blob/1dc1f55f1c75ad4e077cde29788042d6bbd925ba/src/scene-cube.ts#L5-L31))
 If `cubeRange=600` then the range would be changed to `-600` to `600`. If you set the `cubeRange` to be smaller, then your `data` (in this case the pyramid) will appear bigger with respect to the cube. If you set the `cubeRange` to be bigger, then your `data` will look smaller with respect to the cube. 
 
-Each element is optional, if you don't specify the required arguments for any of the elements, this particular element will not be shown.
 
 
 
