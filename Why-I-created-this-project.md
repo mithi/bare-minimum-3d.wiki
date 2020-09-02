@@ -3,7 +3,7 @@ I was looking for a simple charting library for the web where I could declarativ
 The current options that I found were: [`Plotly`](https://plotly.com/python/3d-charts/),  [`x3dom`](https://www.x3dom.org/), [`niekes/d3-3d`](https://github.com/niekes/d3-3d), [`jamesleesaunders/d3-x3d`](https://github.com/jamesleesaunders/d3-x3d), [`gl-vis/plot3d`](https://github.com/gl-vis/gl-plot3d) and [`three.js`](https://threejs.org/).
 
 - `niekes/d3-3d` and `jamesleesaunders/d3-x3d` (unpacked size: [13.2MB](https://www.npmjs.com/package/d3-x3d)) require using d3js for dom manipulation which I think would bloat the project using it. I also plan in using React, and `d3js` is not a very "React way" of doing things.
-- `x3dom` and `three.js` are **extremely** huge, it would be an overkill too use them simply for plotting point, lines and planes. 
+- `x3dom` and `three.js` are **extremely** huge, it would be an overkill too use them simply for plotting points, lines and planes. 
 - `plotly.js-gl3d-dist` (depends on `gl-plot3d`) is actually **the best candidate** given its very straight forward api but unpacked size is [`3.72MB`](https://www.npmjs.com/package/plotly.js-gl3d-dist) (minified is still [`1.4MB`](https://github.com/plotly/plotly.js/blob/master/dist/README.md#plotlyjs-gl3d)) and that does not even include [`react-plotly`](https://github.com/plotly/react-plotly.js/) .
 - And now we're left with `gl-vis/plot3d` which is smaller than `plotly` but it's unpacked size is still [`2.74MB`](https://www.npmjs.com/package/gl-plot3d), and it actually has 16 dependencies! But the real problem here is that it has a relatively poor documentation and almost zero sample codes. 
 
