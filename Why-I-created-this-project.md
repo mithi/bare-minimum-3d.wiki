@@ -1,4 +1,4 @@
-I was looking for a simple charting library for the web where I could declaratively plot a tiny amount of points, lines and planes in 3d. I couldn't find one that suited my needs. I needed this so that I can create robot simulators and 3d geometry demonstrations. 
+I was looking for a simple charting library for the web where I could declaratively plot a tiny amount of points, lines and planes in three dimenstions. I couldn't find one that suited my needs. I needed this so that I can create robot simulators and 3d geometry demonstrations. 
 
 The current options that I found were: [`Plotly`](https://plotly.com/python/3d-charts/),  [`x3dom`](https://www.x3dom.org/), [`niekes/d3-3d`](https://github.com/niekes/d3-3d), [`jamesleesaunders/d3-x3d`](https://github.com/jamesleesaunders/d3-x3d), [`gl-vis/plot3d`](https://github.com/gl-vis/gl-plot3d) and [`three.js`](https://threejs.org/).
 
