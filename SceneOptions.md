@@ -26,7 +26,7 @@ interface AxesOptions {
 }
 ```
 
-Here are some optional elements you can display in addition to your data
+The optional elements you can display in addition to your data
 - `worldAxes`,
 - `edgeAxes`
 - `cubeAxes`
