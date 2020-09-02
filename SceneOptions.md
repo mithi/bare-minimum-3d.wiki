@@ -1,4 +1,3 @@
-# `SceneOptions`
 ```ts
 interface SceneOptions {
     paper: ModelOptions
