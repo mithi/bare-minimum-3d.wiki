@@ -25,12 +25,12 @@ As discussed in the other pages, The world coordinate frame has the yellow point
 |---|---|
 |<img width="1160" alt="Screen Shot 2020-08-31 at 4 15 23 PM" src="https://user-images.githubusercontent.com/1670421/91698449-5536b000-eba5-11ea-9625-0a8bffdc6173.png">|<img width="1150" alt="Screen Shot 2020-08-31 at 4 15 33 PM" src="https://user-images.githubusercontent.com/1670421/91698454-55cf4680-eba5-11ea-8e78-0822199e3b20.png">|
 
-<img width="537" alt="Screen Shot 2020-08-31 at 4 23 48 PM" src="https://user-images.githubusercontent.com/1670421/91700655-d04d9580-eba8-11ea-895b-8e305227bdb9.png">
-
 # `defaultCamZoffset`
 - `defaultCamZoffset` is the distance of the camera coordinate frame from the world coordinate frame origin when `camTz=0` in the `zAxis` direction of the world coordinate frame. 
 - `camTx` is the distance of the camera from the world coordinate frame origin in the `xAxis` direction of the world coordinate frame. 
 - `camTy` is the distance of the camera from the world coordinate from  origin in the `yAxis` direction of the world coordinate frame.
+
+<img width="537" alt="Screen Shot 2020-08-31 at 4 23 48 PM" src="https://user-images.githubusercontent.com/1670421/91700655-d04d9580-eba8-11ea-895b-8e305227bdb9.png">
 
 #  `cubeRx`, `cubeRy`, and `cubeRz`
 
