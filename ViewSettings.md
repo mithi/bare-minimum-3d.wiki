@@ -1,4 +1,4 @@
-```
+```ts
 interface ViewSettings {
     camTx: number
     camTy: number
